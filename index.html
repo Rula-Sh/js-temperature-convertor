@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Temperature Convertor</title>
+  </head>
+  <body>
+    <form id="convert-temprature-form">
+      <h1>Temperature Convertor</h1>
+      <input type="number" id="temperature-input" /><br />
+
+      <input type="radio" id="toFehrenhite" name="unit" />
+      <label for="toFehrenhite">Celsius ➜ Fehrenhite</label><br />
+
+      <input type="radio" id="toCelsius" name="unit" />
+      <label for="toCelsius">Fehrenhite ➜ Celsius</label><br />
+
+      <button type="submit">Convert</button>
+      <p id="result"></p>
+    </form>
+
+    <script src="index.js"></script>
+  </body>
+</html>
